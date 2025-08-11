@@ -120,46 +120,23 @@ export default function Home() {
                         </p> */}
                     </div>
 
-                    <div className="gap-10 lg:flex">
-                        <div className="flex-1 p-10 my-10 text-center shadow-lg rounded-xl dark:bg-white">
-                            <Image src={design} width={100} height={100} alt="design"/>
-                            <h3 className="pt-8 pb-2 text-lg font-medium">Beautiful Designs</h3>
-                            <p className="py-2">
-                                Creating elegant designs suited for your needs following core design theory
-                            </p>
-                            <h4 className="py-8 text-teal-600">Design Tools I need</h4>
-                            <p className="py-1 text-gray-800">Photoshop</p>
-                            <p className="py-1 text-gray-800">Illustrator</p>
-                            <p className="py-1 text-gray-800">Figma</p>
-                            <p className="py-1 text-gray-800">Indesign</p>
-                        </div>
-                        <div className="flex-1 p-10 my-10 text-center shadow-lg rounded-xll dark:bg-white">
-
-                            <Image src={code} width={100} height={100} alt="code"/>
-                            <h3 className="pt-8 pb-2 text-lg font-medium">
-                                Code your dream project
-                            </h3>
-                            <p className="py-2">
-                                Do you have an idea for your next great website? Let's make it a reality.
-                            </p>
-                            <h4 className="py-4 text-teal-600">Design Tools I Use</h4>
-                            <p className="py-1 text-gray-800">Photoshop</p>
-                            <p className="py-1 text-gray-800">Illustrator</p>
-                            <p className="py-1 text-gray-800">Figma</p>
-                            <p className="py-1 text-gray-800">Indesign</p>
-                        </div>
-                        <div className="flex-1 p-10 my-10 text-center shadow-lg rounded-xl dark:bg-white">
-                            <Image src={consulting} width={100} height={100} alt="consulting" />
-                            <h3 className="pt-8 pb-2 text-lg font-medium ">Consulting</h3>
-                            <p className="py-2">
-                                Are you interested in feedback for your current project? I can
-                                give you tips and tricks to level it up.
-                            </p>
-                            <h4 className="py-4 text-teal-600">Design Tools I Use</h4>
-                            <p className="py-1 text-gray-800">Photoshop</p>
-                            <p className="py-1 text-gray-800">Illustrator</p>
-                            <p className="py-1 text-gray-800">Figma</p>
-                            <p className="py-1 text-gray-800">Indesign</p>
+                    
+                </section>
+                <section className="py-10">
+                  <h3 className="mb-4 text-2xl font-bold dark:text-white">Instagram Feed Carousel</h3>
+                   <div className="flex justify-center">
+                        <div className="w-full max-w-2xl overflow-hidden bg-white rounded-lg shadow-md">
+                            <iframe
+                                src="YOUR_SNAPWIDGET_CAROUSEL_EMBED_URL"
+                                title="Instagram Feed Carousel"
+                                width="100%"
+                                height="400"
+                                frameBorder="0"
+                                scrolling="no"
+                                allowtransparency="true"
+                                className="w-full"
+                                style={{ minHeight: "400px" }}
+                           ></iframe>
                         </div>
                     </div>
                 </section>
