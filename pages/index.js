@@ -23,6 +23,29 @@ import pic3 from "../public/davou/don-royal.jpg";
 import pic4 from "../public/davou/malta.jpg";
 import pic5 from "../public/davou/black-label.jpg";
 import pic6 from "../public/davou/coke.jpg";
+import Footer from '../components/Footer';
+
+const socialLinks = [
+    {
+        icon: <AiFillYoutube />,
+        url: "https://youtube.com/yourprofile",
+        label: "Youtube"
+                        
+                        
+    },
+    {
+        icon: <AiFillFacebook/>,
+        url: "https://facebook.com/yourprofile",
+        label: "Facebook"
+                        
+    },
+    {
+        
+        icon: <AiFillInstagram/>,
+        url: "https://instagram.com/yourprofile",
+        label: "Instagram"
+    }
+];
 
 
 
@@ -63,10 +86,20 @@ export default function Home() {
                         <p className="text-md py-5 leading-8 text-gray-800 dark:text-gray-200 max-w-xl mx-auto md;text-xl">A Professional product packs specialist and art director.</p>
                     </div>
                     <div className="flex justify-center gap-16 py-3 text-5xl text-gray-600 dark:text-gray-400">
-                        <Link href="/"><AiFillYoutube /></Link>
+                        {/* <Link href="/"><AiFillYoutube /></Link> 
                         <Link href="/"><AiFillFacebook/></Link>
-                        <Link href="/"><AiFillInstagram/></Link>
-                    
+                        <Link href="/"><AiFillInstagram/></Link>*/}
+                        {socialLinks.map((link, index) => (
+                            <Link 
+                             key={index} 
+                             href={link.url} 
+                             target="_blank" 
+                             rel="noopener noreferrer"
+                             aria-label={link.label}
+                            >
+                                {link.icon}
+                            </Link>
+                        ))}
                     </div>
 
                     <div className="relative mx-auto mt-20 overflow-hidden rounded-full bg-gradient-to-b from-teal-500 w-80 md:h-96 md:w-96">
@@ -207,8 +240,11 @@ export default function Home() {
                                 />
                             </div>
                     </div>
+
                 </section>
             </main>
+            <Footer />
+            
 
         </div>
 
